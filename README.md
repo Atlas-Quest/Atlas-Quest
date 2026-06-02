@@ -1,4 +1,13 @@
-## Hi there 👋
+# Full Stack Software Engineer
+## About Me 👋
+I'm a software developer with a background in Node.js, TypeScript, and JavaScript. Daily committer with a passion for building scalable applications.
+## Tech Stack
+* Programming languages: TypeScript, JavaScript, C++, Go
+* Recent projects: multi_order_orderbook, billstack, irc-support-desk, DSA, irc-support-desk-server
+
+🌱 I’m currently learning how to contribute to open source projects. 
+
+🔭 I’m currently working on billstack
 
 <!--
 **Atlas-Quest/Atlas-Quest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
